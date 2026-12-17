@@ -1,0 +1,9 @@
+/storage/conversations.sqlite3*
+/storage/checkpoints.sqlite3*
+/storage/reviews.sqlite3*
+.env
+**/.env
+.venv
+**/.venv
+venv/
+__pycache__/

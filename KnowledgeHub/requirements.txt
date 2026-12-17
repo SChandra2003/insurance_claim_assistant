@@ -1,0 +1,49 @@
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-experimental
+# Gemini
+langchain-google-genai
+google-genai
+langchain_groq
+# Vector Database
+langchain-chroma
+chromadb
+
+# Hybrid Retrieval
+rank-bm25
+
+# LangGraph
+langgraph>=1.0
+langgraph-checkpoint-sqlite
+
+# Environment Configuration
+python-dotenv
+
+# Document Loading
+pypdf
+unstructured
+
+# Data Handling
+pandas
+numpy
+
+# Backend
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+
+# HTTP Requests
+httpx
+
+# Testing
+pytest
+
+# MCP
+mcp
+langchain-mcp-adapters

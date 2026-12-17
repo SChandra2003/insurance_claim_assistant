@@ -1,0 +1,53 @@
+{
+  "source_groups": [
+    {
+      "source_type": "policy",
+      "count": 6,
+      "folder": "rag_documents/policies",
+      "required_metadata": [
+        "document_id",
+        "source_type",
+        "title",
+        "effective_date",
+        "expiry_date",
+        "version",
+        "department",
+        "access_level"
+      ]
+    },
+    {
+      "source_type": "sop",
+      "count": 5,
+      "folder": "rag_documents/sops",
+      "required_metadata": [
+        "document_id",
+        "source_type",
+        "title",
+        "effective_date",
+        "version",
+        "department",
+        "access_level"
+      ]
+    },
+    {
+      "source_type": "historical_claim",
+      "count": 8,
+      "folder": "rag_documents/historical_claims",
+      "required_metadata": [
+        "document_id",
+        "source_type",
+        "title",
+        "created_date",
+        "version",
+        "department",
+        "access_level"
+      ]
+    }
+  ],
+  "warning": "All records and documents are fictional training assets. Historical outcomes are contextual only and must not be used as binding coverage rules.",
+  "suggested_access_values": [
+    "shared",
+    "claims_officer",
+    "claims_reviewer"
+  ]
+}
